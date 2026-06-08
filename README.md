@@ -1,4 +1,4 @@
-# Dynamic Risk Management: GARCH Volatility Forecasting
+# Volatility & Risk Engine for Quantitative Finance
 
 An automated risk management pipeline that uses GARCH(1,1) modeling to dynamically adjust stop-losses and prevent "whipsaw" losses during high-volatility market regimes.
 
